@@ -1,13 +1,54 @@
 # Changelog
 
-## [v0.1.1](https://github.com/devlooped/Jsontron/tree/v0.1.1) (2026-08-11)
+## [v0.3.1](https://github.com/devlooped/jsontron/tree/v0.3.1) (2026-12-19)
 
-[Full Changelog](https://github.com/devlooped/Jsontron/compare/c31213135636b8c7d0c4d60e596b3d22e742a323...v0.1.1)
+[Full Changelog](https://github.com/devlooped/jsontron/compare/v0.3.0...v0.3.1)
 
 :sparkles: Implemented enhancements:
 
-- Add package icon with purple curly braces branding [\#5](https://github.com/devlooped/Jsontron/pull/5) (@kzu)
-- Add Jsontron rules/assert vocabulary on JsonSchema.Net [\#4](https://github.com/devlooped/Jsontron/pull/4) (@kzu)
+- Bump NuGetizer to 1.6.0 and bundle .NET skill [\#40](https://github.com/devlooped/jsontron/pull/40) (@kzu)
+
+## [v0.3.0](https://github.com/devlooped/jsontron/tree/v0.3.0) (2026-11-30)
+
+[Full Changelog](https://github.com/devlooped/jsontron/compare/v0.2.0...v0.3.0)
+
+:sparkles: Implemented enhancements:
+
+- Multi-language Jsontron: spec, conformance suite, .NET/JS/Python on JQLite [\#26](https://github.com/devlooped/jsontron/pull/26) (@kzu)
+
+:bug: Fixed bugs:
+
+- fix\(dotnet\): report failures without reflection-based serialization [\#31](https://github.com/devlooped/jsontron/pull/31) (@kzu)
+
+:twisted_rightwards_arrows: Merged:
+
+- ci\(js\): configure npm trusted publishing for @devlooped/jsontron [\#33](https://github.com/devlooped/jsontron/pull/33) (@kzu)
+
+## [v0.2.0](https://github.com/devlooped/jsontron/tree/v0.2.0) (2026-11-17)
+
+[Full Changelog](https://github.com/devlooped/jsontron/compare/v0.1.1...v0.2.0)
+
+:sparkles: Implemented enhancements:
+
+- feat: severity \(flag/role\) and id on rules/asserts/reports [\#21](https://github.com/devlooped/jsontron/pull/21) (@kzu)
+- feat: report + let keywords [\#19](https://github.com/devlooped/jsontron/pull/19) (@kzu)
+
+:hammer: Other:
+
+- Bump all open dependency updates together [\#12](https://github.com/devlooped/jsontron/issues/12)
+
+:twisted_rightwards_arrows: Merged:
+
+- Bump all open dependency updates together [\#13](https://github.com/devlooped/jsontron/pull/13) (@Copilot)
+
+## [v0.1.1](https://github.com/devlooped/jsontron/tree/v0.1.1) (2026-08-11)
+
+[Full Changelog](https://github.com/devlooped/jsontron/compare/c31213135636b8c7d0c4d60e596b3d22e742a323...v0.1.1)
+
+:sparkles: Implemented enhancements:
+
+- Add package icon with purple curly braces branding [\#5](https://github.com/devlooped/jsontron/pull/5) (@kzu)
+- Add Jsontron rules/assert vocabulary on JsonSchema.Net [\#4](https://github.com/devlooped/jsontron/pull/4) (@kzu)
 
 
 

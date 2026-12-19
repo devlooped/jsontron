@@ -2,5 +2,6 @@
   <PropertyGroup>
     <Product>Jsontron</Product>
     <ImplicitUsings>true</ImplicitUsings>
+    <PackageProjectUrl>https://devlooped.com/jsontron</PackageProjectUrl>
   </PropertyGroup>
 </Project>

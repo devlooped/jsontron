@@ -6,7 +6,7 @@
     <IsAotCompatible>true</IsAotCompatible>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="JQLite" Version="1.0.0" />
+    <PackageReference Include="JQLite" Version="1.0.2" />
     <PackageReference Include="JsonSchema.Net" Version="9.7.3" />
     <PackageReference Include="NuGetizer" Version="1.6.0">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>

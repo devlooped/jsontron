@@ -118,6 +118,14 @@
 }
 
 // ---------------------------------------------------------------------------
+// Top navigation bar logo
+// ---------------------------------------------------------------------------
+// 40% smaller than the theme's default 96px height.
+.lunet-logo {
+    height: 58px;
+}
+
+// ---------------------------------------------------------------------------
 // Top navigation bar right-side icon buttons (theme toggle, Sponsor, GitHub)
 // ---------------------------------------------------------------------------
 // Match the box spacing of the search magnifying glass (.input-group-text: 0.375rem 0.75rem

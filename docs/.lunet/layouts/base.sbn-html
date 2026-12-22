@@ -12,7 +12,7 @@ layout: _default
     <div id="{{prefix}}" class="container">
       <nav class="navbar navbar-expand-md {{ path0 == "home" ? "" : "sticky-top" }}">
         <a class="navbar-brand" href="{{site.basepath}}/">
-          <img class="{{prefix}}-logo" src="{{site.basepath}}{{site.project_logo_path}}" alt="{{site.title}}" width="96" height="96">
+          <img class="{{prefix}}-logo" src="{{site.basepath}}{{site.project_logo_path}}" alt="{{site.title}}" width="58" height="58">
           <span class="visually-hidden">Home</span>
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
